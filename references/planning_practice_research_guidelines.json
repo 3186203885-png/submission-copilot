@@ -1,0 +1,180 @@
+{
+  "journal_name": "Planning Practice & Research",
+  "publisher": "Routledge / Taylor & Francis",
+  "issn": {
+    "print": "0269-7459",
+    "online": "1360-0583"
+  },
+  "journal_website": "https://www.tandfonline.com/journals/cppr20",
+  "submission_portal": "https://www.tandfonline.com/action/authorSubmission?journalCode=cppr20&page=instructions",
+  
+  "word_count_limit": {
+    "research_articles": {
+      "min_words": 6000,
+      "max_words": 8000,
+      "note": "不包括参考文献"
+    },
+    "practice_papers": {
+      "min_words": 3000,
+      "max_words": 5000,
+      "note": "不包括参考文献"
+    },
+    "commentaries": {
+      "min_words": 1500,
+      "max_words": 3000,
+      "note": "不包括参考文献"
+    }
+  },
+
+  "title_page": {
+    "requirements": [
+      "文章标题",
+      "所有作者姓名",
+      "作者单位/机构 affiliations",
+      "通讯作者完整地址（包括邮箱）",
+      "致谢（Acknowledgements）",
+      "利益冲突声明（Conflict of Interest Statement）",
+      "基金资助信息（Funding）"
+    ],
+    "note": "标题页应与主文档分开提交，用于双盲评审"
+  },
+
+  "cover_letter": {
+    "required": true,
+    "content": [
+      "简要介绍论文主要贡献",
+      "说明论文与期刊范围的契合度",
+      "确认论文未在其他地方发表或审稿",
+      "推荐或回避审稿人（可选）"
+    ],
+    "note": "投稿信应包含在投稿文件中"
+  },
+
+  "abstract": {
+    "max_words": 250,
+    "format": "非结构化摘要（一段式）",
+    "content_requirements": [
+      "研究目的",
+      "方法",
+      "主要发现",
+      "结论/意义"
+    ],
+    "note": "摘要和标题是文章在电子数据库中索引的主要信息部分"
+  },
+
+  "keywords": {
+    "number_required": "3-6个",
+    "guidelines": [
+      "避免使用过于宽泛或复数术语",
+      "避免使用多个概念组合的词",
+      "谨慎使用缩写词，仅使用领域内公认的缩写"
+    ],
+    "example": ["urban planning", "participatory planning", "strategic spatial planning", "sustainable development"]
+  },
+
+  "peer_review": {
+    "type": "双盲评审 (Double-anonymous/Double-blind)",
+    "description": "作者和审稿人互相不知道对方身份",
+    "author_preparation": [
+      "主文档中不得包含作者姓名、单位等识别信息",
+      "标题页单独提交，不发送给审稿人",
+      "引用自己先前工作时应使用第三人称",
+      "致谢和基金信息放在标题页，不出现在主文档",
+      "确保图表不包含机构标识等识别信息"
+    ]
+  },
+
+  "conflict_of_interest": {
+    "required": true,
+    "statement_format": "Disclosure statement",
+    "content": "No potential conflict of interest was reported by the author(s).",
+    "note": "如有利益冲突需详细说明，没有则声明无利益冲突"
+  },
+
+  "funding": {
+    "required": true,
+    "format": "单独部分列出资助来源",
+    "example": "The work was supported by the [Funding Agency] [Grant Number].",
+    "no_funding": "The author(s) received no financial support for the research, authorship, and/or publication of this article."
+  },
+
+  "figures_and_tables": {
+    "format": {
+      "figures": ["TIFF", "EPS", "JPEG", "PDF"],
+      "tables": "Word或Excel格式"
+    },
+    "resolution": {
+      "line_art": "900 dpi",
+      "halftone": "300 dpi",
+      "combination": "500 dpi"
+    },
+    "guidelines": [
+      "图表应在正文中按顺序引用",
+      "每个图表应有简短说明性标题",
+      "图表应清晰可读，不依赖正文也能理解",
+      "彩色图片可免费在线发布，但印刷版可能为黑白",
+      "图表说明应放在正文中图表引用之后"
+    ],
+    "color_figures": "彩色图表可在线发表，但印刷版需与编辑和出版商事先安排，作者可能需要分担费用"
+  },
+
+  "reference_style": {
+    "style": "APA (American Psychological Association) 第7版",
+    "format": "文内作者-年份制，文末按字母顺序排列",
+    "note": "参考文献不计入字数限制"
+  },
+
+  "manuscript_format": {
+    "language": "英语（英式或美式拼写需统一）",
+    "spacing": "双倍行距",
+    "font": "12号字体",
+    "format": "Microsoft Word",
+    "line_number": "建议使用行号"
+  },
+
+  "additional_requirements": {
+    "ethical_statement": "如涉及人类或动物研究，需提供伦理委员会批准声明",
+    "data_availability": "建议提供数据可用性声明",
+    "author_contributions": "部分文章可能需要作者贡献声明",
+    "copyright": "作者需签署版权转让协议"
+  },
+
+  "article_types": [
+    {
+      "type": "Research Articles",
+      "description": "实证研究、理论贡献或综合综述",
+      "word_count": "6,000-8,000字（不含参考文献）"
+    },
+    {
+      "type": "Practice Papers", 
+      "description": "案例研究、实践见解或创新实践报告",
+      "word_count": "3,000-5,000字（不含参考文献）"
+    },
+    {
+      "type": "Commentaries",
+      "description": "对当前问题的批判性见解或反思短文",
+      "word_count": "1,500-3,000字（不含参考文献）"
+    }
+  ],
+
+  "submission_checklist": [
+    "检查字数是否符合要求",
+    "确保使用APA第7版格式",
+    "准备独立的标题页（含作者信息）",
+    "准备匿名化主文档（不含作者信息）",
+    "撰写250字以内摘要",
+    "提供3-6个关键词",
+    "声明利益冲突",
+    "声明基金资助",
+    "确保图表分辨率符合要求",
+    "准备投稿信（Cover Letter）",
+    "检查语言质量和语法"
+  ],
+
+  "notes": [
+    "所有投稿必须通过期刊在线投稿系统提交",
+    "投稿前建议仔细阅读期刊近期发表的文章以了解风格",
+    "接受后的文章将先在线发表，然后编入印刷版期号",
+    "作者可选择开放获取（Open Access）出版选项（需支付APC费用）"
+  ]
+}

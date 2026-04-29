@@ -1,0 +1,13 @@
+# Submission Copilot - Python 依赖
+# 安装: pip install -r requirements.txt
+
+# 文档处理（必需）
+python-docx>=0.8.11
+docxtpl>=0.16.0
+
+# 图像处理（必需）
+Pillow>=9.0.0
+
+# 注意：此 Skill 由 Kimi Code 直接调用，
+# 网络请求（获取期刊指南、解析内容）由 Kimi 处理，
+# 不需要 requests、beautifulsoup4 等网络库

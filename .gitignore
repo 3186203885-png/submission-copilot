@@ -1,0 +1,63 @@
+# 缓存目录
+.submission_cache/
+
+# 本地助手配置
+.claude/
+
+# 输出目录
+Submission_Ready/
+
+# 本地运行生成物/个人数据
+files_manifest.json
+validation_report.json
+config.json
+author_info*.json
+inventory_report.json
+.env
+.env.*
+author_list.docx
+author_biographies.docx
+cover_letter.docx
+title_page.docx
+
+# 临时文件
+*.tmp
+*.temp
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+

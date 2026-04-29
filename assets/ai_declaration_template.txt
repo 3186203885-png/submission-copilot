@@ -1,0 +1,16 @@
+Standard AI Declaration Template
+================================
+
+Use this exact text for AI declarations in submissions:
+
+---
+
+During the preparation of this work, the authors used Claude Opus 4.6 solely for the purpose of language polishing and copyediting. After using this tool, the authors reviewed and revised the content as needed and take full responsibility for the final content of the manuscript.
+
+---
+
+Usage Notes:
+- Use this declaration when AI was used ONLY for language editing/proofreading
+- Do not modify the text unless the AI tool or usage scope changes
+- If other AI tools were used (e.g., for data analysis, figure generation), 
+  add them to the declaration
